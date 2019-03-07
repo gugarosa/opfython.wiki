@@ -1,5 +1,3 @@
-# Contributors
-
 Nobody can manage to handle all things by its own, right? Here you can find all of OPFython's contributors. From the main developer to additional implementations, they will be referred here.
 
 ## Optimum-Path Forest

@@ -1,0 +1,1 @@
+[`opfython`](https://github.com/gugarosa/opfython)© Copyright 2019 – Licensed by [GPL-3.0](https://github.com/gugarosa/opfython/blob/master/LICENSE)

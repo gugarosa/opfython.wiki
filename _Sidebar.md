@@ -4,7 +4,7 @@
 ## Code resources
 1. [Tutorial: Your first classification](https://github.com/gugarosa/opfython/wiki/Tutorial:-Your-first-classification)
 2. [Snippets](https://github.com/gugarosa/opfython/wiki/Snippets)
-3. [Types of Classifiers]()
+3. [Types of Classifiers](https://github.com/gugarosa/opfython/wiki/Types-of-Classifiers)
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/opfython/wiki/Contributors)

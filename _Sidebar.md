@@ -8,6 +8,6 @@
 
 ## Other resources
 1. [Contributors](https://github.com/gugarosa/opfython/wiki/Contributors)
-2. [Frequently Asked Questions]()
+2. [Frequently Asked Questions](https://github.com/gugarosa/opfython/wiki/Frequently-Asked-Questions)
 3. [Testing](https://github.com/gugarosa/opfython/wiki/Testing)
 4. [To-Do](https://github.com/gugarosa/opfython/wiki/To-Do)

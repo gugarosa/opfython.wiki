@@ -1,6 +1,6 @@
 ### LibOPF
 
-The original LibOPF file format can be depicted as the following:
+The original LibOPF file format can be depicted as following:
 
 ```
 <# of samples> <# of labels> <# of features>

@@ -12,7 +12,7 @@ The original LibOPF file format can be depicted as following:
 <n-1> <label> <feature 1 from sample n-1> <feature 2 from sample n-1> ... 
 ```
 
-Note that the file must be binary with no blank spaces (ASCII representation just for illustration). Also, the first line of the file, 5 3 2, contains, respectively, the dataset size, the number of labels (classes) and the number of features in the feature vectors. The remaining lines contain the sample identifiers, its label and the feature values for each sample.
+Note that the file must be binary with no blank spaces (ASCII representation just for illustration).
 
 ### OPFython
 

@@ -3,7 +3,7 @@
 
 ## Code resources
 1. [Tutorial: Your first classification]()
-2. [Snippets]()
+2. [Snippets](https://github.com/gugarosa/opfython/wiki/Snippets)
 3. [Types of Classifiers]()
 
 ## Other resources

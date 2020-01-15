@@ -1,7 +1,7 @@
-### Supervised OPF
+### Supervised Optimum-Path Forest
 
-### KNN-based Supervised OPF
+### KNN-based Supervised Optimum-Path Forest
 
-### Semi-Supervised OPF
+### Semi-Supervised Optimum-Path Forest
 
-### Unsupervised OPF
+### Unsupervised Optimum-Path Forest

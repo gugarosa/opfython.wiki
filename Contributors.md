@@ -1,14 +1,14 @@
-Nobody can manage to handle all things by its own, right? Here you can find all of OPFython's contributors. From the main developer to additional implementations, they will be referred here.
+Nobody can manage to handle all things on its own, right? Here you can find all of OPFython's contributors. From the leading developer to additional implementations, they will be referred here.
 
 ## Development
 
-Someone gotta get its hands in the dirty.
+Someone has to get its hands in the dirt.
 
 * Gustavo Henrique de Rosa
 
 ## Advisor
 
-An idea begins from somewhere. And we get inspired by that.
+An idea begins from somewhere. Furthermore, we get inspired by that.
 
 * Alexandre Xavier Falcão
 

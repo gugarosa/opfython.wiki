@@ -16,4 +16,4 @@ Note that the file must be binary with no blank spaces (ASCII representation jus
 
 ### OPFython
 
-In OPFython, we almost adopt the same file format as LibOPF. For the sake of easiness, we do not include the header line (# samples, # classes and # features) and we load files from the following extensions: `.txt`, `.csv` and `.json`, instead of the binary format.
+In OPFython, we almost adopt the same file format as LibOPF. For the sake of easiness, we do not include the header line (# samples, # classes, and # features) and we load files from the following extensions: `.txt`, `.csv` and `.json`, instead of the binary format.

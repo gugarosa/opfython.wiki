@@ -15,7 +15,7 @@ The next step is to load any data, where it should be a numpy array. We offer so
 txt = l.load_txt('data/boat.txt')	 
   
 # Parsing a pre-loaded numpy array	 
-X, Y=p.parse_loader(txt)
+X, Y = p.parse_loader(txt)
 ```
 
 Next, if one desires, the data can be split into training, validation, or testing sets.
@@ -43,7 +43,7 @@ Further, new predictions can be realized with another simple command.
 
 ```
 # Predicts new data	  
-preds=opf.predict(X_test)
+preds = opf.predict(X_test)
 ```
 
 In order to check how effective the classifier was, one can use our pre-defined metrics, such as the OPF-based accuracy.

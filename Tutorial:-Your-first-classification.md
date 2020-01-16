@@ -5,7 +5,7 @@ import opfython.math.general as g
 import opfython.stream.loader as l	 
 import opfython.stream.parser as p	 
 import opfython.stream.splitter as s	  
-fromopfython.models.supervisedimportSupervisedOPF
+from opfython.models.supervised import SupervisedOPF
 ```
 
 The next step is to load any data, where it should be a numpy array. We offer some pre-loading and pre-parsing methods in order to assist users loading data from .txt, .csv or .json files.

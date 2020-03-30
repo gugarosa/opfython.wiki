@@ -18,7 +18,8 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
 ## Math
  * calculate_distances.py: A how-to guide in calculating several distance metrics;
  * general_purpose.py: General purpose functions implemented to assist other methods;
- * generate_random_numbers.py: How-to generate random numbers.
+ * generate_random_numbers.py: How-to generate random numbers;
+ * pre_compute_distances.py: Pre-computes a distance file for speeding up the algorithm.
 
 ## Models
  * create_knn_supervised_opf.py: How-to create a KNNSupervisedOPF class;

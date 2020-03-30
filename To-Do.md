@@ -1,4 +1,5 @@
 ## Models
+ * Fuzzy OPF;
  * Probabilistic OPF.
 
 ## Subgraphs

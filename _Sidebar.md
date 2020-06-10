@@ -11,4 +11,3 @@
 2. [Frequently Asked Questions](https://github.com/gugarosa/opfython/wiki/Frequently-Asked-Questions)
 3. [OPF File Format](https://github.com/gugarosa/opfython/wiki/OPF-File-Format)
 4. [Testing](https://github.com/gugarosa/opfython/wiki/Testing)
-5. [To-Do](https://github.com/gugarosa/opfython/wiki/To-Do)

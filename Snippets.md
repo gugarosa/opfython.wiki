@@ -5,6 +5,7 @@ Our code belongs to everyone. Thus, we strive to offer the most possible comment
  * semi_supervised_opf_training.py: Semi-Supervised OPF training;
  * supervised_opf_agglomerative.py: Supervised OPF agglomerative learning;
  * supervised_opf_learning.py: Supervised OPF learning;
+ * supervised_opf_pre_computed_distances.py: Supervised OPF training with pre-computed distances;
  * supervised_opf_pruning.py: Supervised OPF pruning;
  * supervised_opf_training.py: Supervised OPF training;
  * unsupervised_opf_clustering.py: Unsupervised OPF clustering.

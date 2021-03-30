@@ -12,7 +12,7 @@ The original LibOPF file format can be depicted as following:
 <n-1> <label> <feature 1 from sample n-1> <feature 2 from sample n-1> ... 
 ```
 
-Note that the file must be binary with no blank spaces (ASCII representation just for illustration).
+Note that the file must be binary with no blank spaces (ASCII representation just for illustration). Additionally, note that LibOPF labels starts from `1` instead of `0`.
 
 ## OPFython
 
